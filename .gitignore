@@ -1,0 +1,56 @@
+# Secrets / environment
+.env
+.env.*
+!.env.example
+kaggle.json
+credentials.json
+secrets.json
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Node / frontend
+node_modules/
+dist/
+build/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Data (raw & processed) — keep only .gitkeep and explicitly whitelisted samples
+data/raw/*
+data/processed/*
+!data/raw/**/.gitkeep
+!data/processed/.gitkeep
+!data/samples/**
+
+# Tabular / binary data and model artifact formats
+*.csv
+*.xlsx
+*.parquet
+*.pkl
+*.joblib
+*.pt
+*.pth
+
+# ML artifacts
+ml/artifacts/*
+!ml/artifacts/.gitkeep
+
+# Alembic-generated local db
+*.sqlite3
+*.db
